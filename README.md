@@ -287,14 +287,6 @@ Measure the final claim outside the Python processes so dependency setup is incl
 
 Do not deploy a checkpoint from this repository to physical machinery or a safety-critical system.
 
-## Challenge submission
-
-This repository is prepared for the Griffin reinforcement-learning track of the Launchpad
-Challenge. The submission deadline is **2 August 2026, 23:59 Singapore time (SGT, UTC+8)**. The
-two-minute demo plan and the reproducibility checklist are kept in `docs/` so the public repository
-and the submitted claims remain aligned.
-
-The form-ready, sub-1,000-word response is [the five-pillar write-up](docs/WRITEUP.md).
 
 ## Contributing and security
 
