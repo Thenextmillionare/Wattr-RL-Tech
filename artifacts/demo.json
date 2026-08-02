@@ -1,0 +1,9 @@
+{
+  "action_rms": 1.7033695096393788,
+  "checkpoint": "ppo_seed7.pt",
+  "episode_return": -261.3974261678392,
+  "frames": 200,
+  "scenario": "latency",
+  "seed": 20000,
+  "training_seed": 7
+}

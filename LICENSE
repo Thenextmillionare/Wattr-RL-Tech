@@ -1,0 +1,28 @@
+Wattr Evaluation-Only License
+
+Copyright (c) 2026 Wattr. All rights reserved.
+
+Permission is granted to Launchpad 2026 organisers and matched judges who have
+lawful access to this repository to view and execute the unmodified software
+solely for evaluating the associated competition submission. That permission
+includes cloning or downloading the repository and making the temporary copies
+technically necessary to install dependencies, run the documented commands,
+and retain an internal judging record.
+
+Except for those narrow judging copies, no permission is granted to copy,
+modify, distribute, publish, sublicense, sell, commercialise, train on, or
+create derivative works from this software, in whole or in part. No patent,
+trademark, trade-secret, or other intellectual property licence is granted by
+implication or otherwise.
+
+Rights separately granted to the Launchpad 2026 organisers through the
+challenge platform's accepted terms are unaffected by this notice.
+
+Third-party dependencies and referenced works remain subject to their
+respective licences. They are not relicensed by this file.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
