@@ -1,0 +1,132 @@
+{
+  "algorithm": "stable_baselines3_ppo_2.7.0",
+  "checkpoint": "sb3_seed7.zip",
+  "checkpoint_sha256": "ef0cf341a8ff16ff10da2d0a19bdb09741b36f89c2ab680fb96273abb3f7cf74",
+  "config_file": "configs/competition.json",
+  "config_fingerprint": "4708659fa6f6d62a363ddc117689ca840fe0fb48ce4b55c850f0ac35c0e7269e",
+  "curve": [
+    {
+      "env_steps": 0,
+      "eval_episodes": 10,
+      "mean_return": -1250.8590058349769,
+      "std_return": 342.3640834293998
+    },
+    {
+      "env_steps": 102400,
+      "eval_episodes": 10,
+      "mean_return": -1106.5347858598125,
+      "std_return": 227.074985507712
+    },
+    {
+      "env_steps": 204800,
+      "eval_episodes": 10,
+      "mean_return": -981.6288885886557,
+      "std_return": 199.7546916375796
+    },
+    {
+      "env_steps": 307200,
+      "eval_episodes": 10,
+      "mean_return": -903.6706647297157,
+      "std_return": 207.60617769495158
+    },
+    {
+      "env_steps": 409600,
+      "eval_episodes": 10,
+      "mean_return": -857.0405352765323,
+      "std_return": 216.20538961259584
+    },
+    {
+      "env_steps": 512000,
+      "eval_episodes": 10,
+      "mean_return": -364.9415488344215,
+      "std_return": 251.35929783193794
+    },
+    {
+      "env_steps": 614400,
+      "eval_episodes": 10,
+      "mean_return": -676.5522052920244,
+      "std_return": 303.9409674228357
+    },
+    {
+      "env_steps": 716800,
+      "eval_episodes": 10,
+      "mean_return": -212.3096166685482,
+      "std_return": 178.90262418707394
+    },
+    {
+      "env_steps": 819200,
+      "eval_episodes": 10,
+      "mean_return": -179.7077050519474,
+      "std_return": 131.09286577982581
+    },
+    {
+      "env_steps": 921600,
+      "eval_episodes": 10,
+      "mean_return": -175.1232063540716,
+      "std_return": 126.8199146771708
+    },
+    {
+      "env_steps": 1024000,
+      "eval_episodes": 10,
+      "mean_return": -173.2326011391781,
+      "std_return": 125.29183516475592
+    }
+  ],
+  "environment": {
+    "id": "Pendulum-v1",
+    "max_episode_steps": 200
+  },
+  "evaluation_env_steps": 22000,
+  "evaluation_wall_clock_seconds": 3.3439666650956497,
+  "implementation": "stable_baselines3.PPO",
+  "optimizer_wall_clock_seconds": 404.31342858285643,
+  "perturbations": {
+    "actuation_latency_steps": 1,
+    "impulse_step": 100,
+    "impulse_torque": 1.0,
+    "sensor_dropout_steps": [
+      25,
+      75,
+      125,
+      175
+    ]
+  },
+  "run_wall_clock_seconds": 407.65743008302525,
+  "runtime": {
+    "device": "cpu",
+    "machine_architecture": "arm64",
+    "operating_system": "Darwin",
+    "packages": {
+      "gymnasium": "1.2.0",
+      "numpy": "2.5.1",
+      "stable_baselines3": "2.7.0",
+      "torch": "2.7.1"
+    },
+    "python": "3.13.9",
+    "python_executable_kind": "python"
+  },
+  "seed": 7,
+  "trained_env_steps": 1024000,
+  "training_config": {
+    "baseline_rollout_steps": 2048,
+    "clip_coefficient": 0.2,
+    "curve_evaluation_episodes": 10,
+    "entropy_coefficient": 0.0,
+    "evaluation_interval_steps": 102400,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "initial_log_std": -0.5,
+    "learning_rate": 0.0003,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 64,
+    "rollout_steps": 2048,
+    "total_steps": 1024000,
+    "update_epochs": 10,
+    "value_clip_coefficient": 0.2,
+    "value_coefficient": 0.5
+  }
+}

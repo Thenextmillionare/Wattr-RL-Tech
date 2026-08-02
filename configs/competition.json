@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "id": "Pendulum-v1",
+    "max_episode_steps": 200
+  },
+  "training": {
+    "total_steps": 1024000,
+    "evaluation_interval_steps": 102400,
+    "curve_evaluation_episodes": 10,
+    "baseline_rollout_steps": 2048,
+    "rollout_steps": 2048,
+    "update_epochs": 10,
+    "minibatch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_coefficient": 0.2,
+    "value_clip_coefficient": 0.2,
+    "value_coefficient": 0.5,
+    "entropy_coefficient": 0.0,
+    "max_grad_norm": 0.5,
+    "hidden_sizes": [64, 64],
+    "initial_log_std": -0.5
+  },
+  "evaluation": {
+    "training_seeds": [7, 42, 2026],
+    "curve_eval_seed_start": 5000,
+    "eval_seed_start": 20000,
+    "episodes": 50,
+    "require_complete_grid": true,
+    "scenarios": ["nominal", "latency", "sensor_dropout", "impulse"]
+  },
+  "perturbations": {
+    "actuation_latency_steps": 1,
+    "sensor_dropout_steps": [25, 75, 125, 175],
+    "impulse_step": 100,
+    "impulse_torque": 1.0
+  }
+}

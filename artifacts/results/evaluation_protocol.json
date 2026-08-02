@@ -1,0 +1,24 @@
+{
+  "all_seed_partitions_are_disjoint": true,
+  "complete_grid_certified": true,
+  "config": "configs/competition.json",
+  "config_fingerprint": "4708659fa6f6d62a363ddc117689ca840fe0fb48ce4b55c850f0ac35c0e7269e",
+  "config_sha256": "25e26b53753ce0d918b7235934fcd95cdaa767a4c23bdb15b4bb286ba5dab7d9",
+  "curve_eval_seed_first": 5000,
+  "curve_eval_seed_last": 5009,
+  "episode_rows": 1400,
+  "episodes_per_policy_seed_per_scenario": 50,
+  "eval_seed_first": 20000,
+  "eval_seed_last": 20049,
+  "scenarios": [
+    "nominal",
+    "actuation_latency",
+    "sensor_dropout",
+    "torque_impulse"
+  ],
+  "training_seeds": [
+    7,
+    42,
+    2026
+  ]
+}
